@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore Tokyo | The Travel Diary</title>
+  <!-- Bootstrap 5 CSS from CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Our own small stylesheet -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg site-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="../index.html">🎒 The Travel Diary</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#travelNavbar" aria-controls="travelNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="travelNavbar">
+      <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="where-to-next.html">Where to Next?</a></li>
+<li class="nav-item"><a class="nav-link" href="maps.html">Maps</a></li>
+<li class="nav-item"><a class="nav-link" href="weather.html">Weather</a></li>
+<li class="nav-item"><a class="nav-link" href="my-travel-diary.html">My Diary</a></li></ul>
+    </div>
+  </div>
+</nav>
+<main>
+
+<div class="container">
+  <header class="page-banner">
+    <p class="eyebrow">🇯🇵 A backpacker's city guide</p>
+    <h1>Explore Tokyo</h1>
+    <p class="lead mb-0">A brilliant mix of glowing city streets, quiet shrines, gardens and food adventures.</p>
+  </header>
+  <section class="content-section">
+    <p class="eyebrow">Photo postcard</p><h2 class="section-title">A little look around Tokyo</h2>
+    <!-- Bootstrap carousel: use the arrows or indicators to change photos. -->
+    <div id="japanCarousel" class="carousel slide photo-carousel" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#japanCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#japanCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#japanCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner"><div class="carousel-item active">
+          <img src="https://ak-d.tripcdn.com/images/1mi4r424x9axz74544C31.png?proc=resize%2Fm_z%2Cw_375%2Ch_0%3Bformat%2Ff_webp%2C9C2E" class="d-block w-100" alt="Tokyo after dark in Tokyo">
+          <div class="carousel-caption"><h5>Tokyo after dark</h5></div>
+        </div><div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=1400&q=85" class="d-block w-100" alt="City crossing in Tokyo">
+          <div class="carousel-caption"><h5>City crossing</h5></div>
+        </div><div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1400&q=85" class="d-block w-100" alt="Traditional Japan in Tokyo">
+          <div class="carousel-caption"><h5>Traditional Japan</h5></div>
+        </div></div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#japanCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#japanCarousel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span></button>
+    </div>
+  </section>
+  <section class="content-section">
+    <p class="eyebrow">Don't miss these</p><h2 class="section-title">Places to visit</h2>
+    <div class="row g-4"><div class="col-md-4"><div class="card info-card">
+          <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=900&q=85" class="card-img-top" alt="Shibuya Crossing">
+          <div class="card-body"><h3 class="h5">Shibuya Crossing</h3><p class="mb-0">Watch the famous crossing and explore the colourful shops nearby.</p></div>
+        </div></div><div class="col-md-4"><div class="card info-card">
+          <img src="https://d1s09xku4jkn9v.cloudfront.net/alternate/eed6196a9c01485a80386d969ca0daeb_800.jpeg" class="card-img-top" alt="Senso-ji Temple">
+          <div class="card-body"><h3 class="h5">Senso-ji Temple</h3><p class="mb-0">Visit a historic temple and browse the traditional Nakamise street.</p></div>
+        </div></div><div class="col-md-4"><div class="card info-card">
+          <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=85" class="card-img-top" alt="Shinjuku Gyoen">
+          <div class="card-body"><h3 class="h5">Shinjuku Gyoen</h3><p class="mb-0">Take a peaceful break in a garden filled with seasonal beauty.</p></div>
+        </div></div></div>
+  </section>
+  <section class="content-section">
+    <p class="eyebrow">Local flavour</p><h2 class="section-title">Food, culture &amp; planning</h2>
+    <!-- Bootstrap accordion keeps the information neat on smaller screens. -->
+    <div class="accordion" id="japanInfo">
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#japanFood" aria-expanded="true" aria-controls="japanFood">🍴 Food to try</button></h2><div id="japanFood" class="accordion-collapse collapse show" data-bs-parent="#japanInfo"><div class="accordion-body">Taste ramen, sushi, onigiri and fluffy Japanese pancakes. Try local food respectfully and check ingredients if needed.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#japanCulture" aria-expanded="false" aria-controls="japanCulture">🎭 Culture &amp; local life</button></h2><div id="japanCulture" class="accordion-collapse collapse" data-bs-parent="#japanInfo"><div class="accordion-body">Explore temples, anime shops, design stores and the polite everyday customs that make Tokyo special.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#japanSeason" aria-expanded="false" aria-controls="japanSeason">🌼 Best time to visit</button></h2><div id="japanSeason" class="accordion-collapse collapse" data-bs-parent="#japanInfo"><div class="accordion-body">March to May for spring blossoms or October to November for crisp autumn colours.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#japanTips" aria-expanded="false" aria-controls="japanTips">🎒 Backpacker travel tips</button></h2><div id="japanTips" class="accordion-collapse collapse" data-bs-parent="#japanInfo"><div class="accordion-body">Keep your voice low on public transport, carry some cash and follow signs for recycling and rubbish bins.</div></div></div>
+    </div>
+  </section>
+  <div class="d-flex flex-wrap gap-2 mb-4">
+    <a class="btn btn-outline-travel" href="where-to-next.html">← All destinations</a>
+    <a class="btn btn-travel" href="my-travel-diary.html">Visit my travel diary →</a>
+  </div>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container text-center">
+    <h5>🎒 The Travel Diary</h5>
+    <p class="mb-2">Collect moments, not just miles.</p>
+    <p class="small mb-0"> <a href="../index.html">Back to top</a></p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
